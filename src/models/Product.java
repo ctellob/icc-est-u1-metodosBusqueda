@@ -1,14 +1,14 @@
 package models;
 
 public class Product {
-    // 2 atributos, Nombre y Cantidad, Conatructor con los 2 atributos, setters,
+    // 2 atributos, Nombre y edad, Conatructor con los 2 atributos, setters,
     // getters y toString
     private String name;
-    private int cantidad;
+    private int edad;
 
-    public Product(String name, int cantidad) {
+    public Product(String name, int edad) {
         this.name = name;
-        this.cantidad = cantidad;
+        this.edad = edad;
     }
 
     public String getName() {
@@ -19,17 +19,17 @@ public class Product {
         this.name = name;
     }
 
-    public int getCantidad() {
-        return cantidad;
+    public int getedad() {
+        return edad;
     }
 
-    public void setCantidad(int cantidad) {
-        this.cantidad = cantidad;
+    public void setedad(int edad) {
+        this.edad = edad;
     }
 
     @Override
     public String toString() {
-        return "Product [name=" + name + ", cantidad=" + cantidad + "]";
+        return "Product [name=" + name + ", edad=" + edad + "]";
     }
 
 }
